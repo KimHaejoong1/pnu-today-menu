@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>부산대 오늘의 식단</title>
+  <link rel="stylesheet" href="popup.css">
+</head>
+<body>
+  <div class="container">
+    <header class="header">
+      <h1>🍚 오늘의 식단</h1>
+      <span class="date" id="today-date"></span>
+    </header>
+
+    <nav class="tabs">
+      <button class="tab active" data-meal="breakfast">조식</button>
+      <button class="tab" data-meal="lunch">중식</button>
+      <button class="tab" data-meal="dinner">석식</button>
+    </nav>
+
+    <div class="meal-time" id="meal-time"></div>
+
+    <main class="content" id="meal-content">
+      <div class="loading">
+        <div class="spinner"></div>
+        <p>식단 정보를 불러오는 중...</p>
+      </div>
+    </main>
+
+  </div>
+
+  <script src="popup.js"></script>
+</body>
+</html>

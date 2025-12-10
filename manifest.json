@@ -1,0 +1,20 @@
+{
+  "manifest_version": 3,
+  "name": "부산대 오늘의 식단",
+  "version": "1.0",
+  "description": "부산대학교 학생지원시스템의 오늘의 식단을 빠르게 확인하세요",
+  "host_permissions": ["https://onestop.pusan.ac.kr/*"],
+  "action": {
+    "default_popup": "popup.html",
+    "default_icon": {
+      "16": "icons/icon16.png",
+      "48": "icons/icon48.png",
+      "128": "icons/icon128.png"
+    }
+  },
+  "icons": {
+    "16": "icons/icon16.png",
+    "48": "icons/icon48.png",
+    "128": "icons/icon128.png"
+  }
+}
